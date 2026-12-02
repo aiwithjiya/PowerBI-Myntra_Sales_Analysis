@@ -361,4 +361,4 @@ If you found this project useful or interesting, consider giving this repository
 🚀 Built with Microsoft Power BI | Power Query | DAX | Data Analytics
 
 ## Author
-** Jiya Patel**
+Jiya Patel
